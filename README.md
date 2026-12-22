@@ -25,6 +25,7 @@ v10.6 adds the eleven **TENETS ∞** after the Nature Clause. The public site te
 
 | Application | What you can do |
 | --- | --- |
+| [Prompt Builder](https://trevor-ryan-burkholder.github.io/loki-unified/#builder) | Assemble a public-safe LOKI v10.6 system prompt |
 | [Studio](https://trevor-ryan-burkholder.github.io/loki-unified/#studio) | Compose and execute ordered deterministic workflows |
 | [Nexus / Council](https://trevor-ryan-burkholder.github.io/loki-unified/#nexus) | Review proposals through five structured lenses |
 | [Codex](https://trevor-ryan-burkholder.github.io/loki-unified/#codex) | Save and search source-attributed knowledge |
@@ -107,10 +108,11 @@ The public changelog is educational. Earlier private packages, personal notes an
 No account, API key or installation is required to use the public website.
 
 1. Open [LOKI](https://trevor-ryan-burkholder.github.io/loki-unified/).
-2. Start the Academy, or enter Studio.
+2. Load the public demo workspace, start the Academy, or enter Studio.
 3. Save a workflow with ordered subsystem names, such as DIAMOND, FORGE, RAINBOW, TENET.
 4. Enter an objective and run the local workflow.
-5. Export the project as JSON to preserve it or transfer it to another device.
+5. Optionally assemble a public v10.6 prompt in the [Prompt Builder](https://trevor-ryan-burkholder.github.io/loki-unified/#builder).
+6. Export the project as JSON to preserve it or transfer it to another device.
 
 Workspace changes are stored in the current browser when local storage is available. Export important work explicitly. There is no cloud synchronization.
 
@@ -131,6 +133,7 @@ docs/
   index.html          Ecosystem launchpad
   app.js              Application routes and interactions
   core.js             Deterministic workspace engine
+  prompt.js           Public v10.6 prompt assembler
   style.css           Shared visual system
   guide.html          Operator guide
   academy/index.html  Standalone learning portal
