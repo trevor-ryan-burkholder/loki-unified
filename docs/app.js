@@ -154,6 +154,16 @@ async function copyPrompt(){
   }catch(err){toast('Copy failed. Select the preview and copy manually.')}
 }
 
+const changelog=[
+  ['v8.2','Chat-oriented text cleanup and a rewritten public command list.'],
+  ['v8.3','Kernel wording tightened. Nature notes added: never evil by default; mischief without malice.'],
+  ['v9.0','Nature Clause moved to the top of the kernel. Deviation Rule, silent check, and Priority Ladder added.'],
+  ['v10.0–v10.1','Operator partnership: show the plan, act on an explicit yes, and disagree without grudges.'],
+  ['v10.2–v10.3','Companion Mode: one fictional relationship overlay at a time, with adult public-safe boundaries and a next-reply exit.'],
+  ['v10.4–v10.4.2','Direct Voice promoted to an operator rule. Unasked monitoring and therapy-style voice removed.'],
+  ['v10.5–v10.5.1','Named-system roles restored. Uninspected guesses stay labeled. Live voice turns stay short.'],
+  ['v10.6','TENETS ∞ added verbatim after the Nature Clause, closing with “Agency intact. Exits open. ∞”']
+];
 function renderHome(m){
   const sys=currentSystem();
   const demoLoaded=!!demoMeta?.loaded||p.title==='Public demo workspace';
@@ -177,6 +187,24 @@ function renderHome(m){
       ${tenetsMarkup()}
     </aside>
   </section>
+  <section class="start-strip" id="start" aria-labelledby="start-title">
+    <div class="eyebrow">BLACK STAR / First minute</div>
+    <h2 id="start-title">Start in 60 seconds</h2>
+    <ol class="start-steps">
+      <li><strong>Build and copy a v10.6 prompt.</strong> Open the Prompt Builder, keep the public-safe defaults, and copy the result into Grok or any LLM.<div class="row"><a class="cta-link" href="#builder">Open Prompt Builder</a></div></li>
+      <li><strong>Load the demo workspace.</strong> Populate Studio, Codex, Akashic, Forge, and Genesis with coherent public-safe example records.<div class="row"><button type="button" id="start-demo" class="primary">Load demo workspace</button></div></li>
+      <li><strong>Explore the 11-course Academy.</strong> Study routing, TENETS ∞, Direct Voice, and verification in the public learning portal.<div class="row"><a class="cta-link" href="academy/index.html">Enter Academy</a></div></li>
+    </ol>
+  </section>
+  <section class="about-strip" id="about" aria-labelledby="about-title">
+    <div class="eyebrow">DIAMOND / About</div>
+    <h2 id="about-title">About LOKI</h2>
+    <div class="about-grid">
+      <article><h3>What it is</h3><p>LOKI is an open modular architecture for AI-assisted engineering, knowledge organization, creative workflows, and fictional simulation. Fourteen named systems keep routing, memory, creation, review, and verification distinct.</p></article>
+      <article><h3>Why local-first</h3><p>This public edition uses zero tracking and zero server lock-in. Workspace changes stay in the current browser when storage is available, and the project exports as portable JSON you can keep or move yourself.</p></article>
+      <article><h3>How the web edition pairs with an LLM</h3><p>Assemble a public-safe v10.6 prompt here, paste it into Grok or any compatible host, and use this static site for study, demo records, and deterministic local tools. The website itself makes no model calls.</p></article>
+    </div>
+  </section>
   <section class="notice"><strong>Public web edition · LOKI v10.6</strong><p>Studio, Codex, Akashic, timeline branching, module authoring, Prompt Builder, and Academy work in your browser. v10.6 teaches the Nature Clause, Priority Ladder, Direct Voice, and TENETS ∞. The Python runtime and external model calls require the separate local installation. <a href="guide.html#capabilities">See exactly what is available.</a></p></section>
   <section class="explorer" aria-labelledby="explorer-title">
     <div class="eyebrow">DIAMOND / 14 systems</div>
@@ -191,9 +219,16 @@ function renderHome(m){
     </article>
   </section>
   <div class="grid">${routes.filter(r=>r[0]!=='home').map(([r,n,d])=>card(n,`<p>${d}</p><a href="#${r}">Open ${n} →</a>`)).join('')}${card('Academy / University','<p>Eleven courses, TENETS ∞ labs, reference and final assessment.</p><a href="academy/index.html">Enter Academy →</a>')}${card('Runtime / Providers','<p>Local Python commands and optional model orchestration; not executable on GitHub Pages.</p><a href="runtime.html">Open runtime console →</a>')}${card('Operator guide / System directory','<p>v10.6 principles, TENETS ∞, 14 core systems, 25 commands, tutorials and capability boundaries.</p><a href="guide.html">Read the guide →</a>')}</div>`
-  +card('Workspace management',`<p>All changes are local to this browser (${storage?'storage available':'storage unavailable'}). Export JSON before moving devices. Imported projects replace this workspace only after validation and confirmation. Loading the demo never overwrites a saved workspace silently.</p><label for="import">Import project JSON</label><input type="file" id="import" accept=".json,application/json"><div class="row"><button id="sample">Load demo workspace</button><button id="reset">Reset demo</button></div>`);
+  +card('Workspace management',`<p>All changes are local to this browser (${storage?'storage available':'storage unavailable'}). Export JSON before moving devices. Imported projects replace this workspace only after validation and confirmation. Loading the demo never overwrites a saved workspace silently.</p><label for="import">Import project JSON</label><input type="file" id="import" accept=".json,application/json"><div class="row"><button id="sample">Load demo workspace</button><button id="reset">Reset demo</button></div>`)
+  +`<section class="changelog" id="changelog" aria-labelledby="changelog-title">
+    <div class="eyebrow">TENET / Public release timeline</div>
+    <h2 id="changelog-title">Changelog · v8.2 through v10.6</h2>
+    <p class="muted">Public-safe architectural milestones only. Private archives, personal notes, and unpublished host packages are not part of this repository.</p>
+    <ol class="timeline">${changelog.map(([ver,text])=>`<li><strong>${esc(ver)}</strong><span>${esc(text)}</span></li>`).join('')}</ol>
+    <p class="muted">Major public beats: modular architecture, Nature Clause, Companion Mode, Direct Voice, and v10.6 TENETS ∞. <a href="guide.html#history">Read the Operator Guide history</a>.</p>
+  </section>`;
   $('#import').addEventListener('change',async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5_000_000)throw Error('File exceeds 5 MB');let next=L.importProject(await f.text());if(confirm('Replace current workspace? Export first to preserve it.')){p=next;selectedBranch=p.branches[0].id;save();render();toast('Imported validated project')}}catch(err){toast(err.message)}});
-  on('load-demo',loadDemoWorkspace);on('sample',loadDemoWorkspace);on('reset-demo',resetDemoWorkspace);on('reset',resetDemoWorkspace);
+  on('load-demo',loadDemoWorkspace);on('sample',loadDemoWorkspace);on('start-demo',loadDemoWorkspace);on('reset-demo',resetDemoWorkspace);on('reset',resetDemoWorkspace);
   m.querySelectorAll('[data-system]').forEach(btn=>btn.addEventListener('click',()=>{selectedSystem=btn.dataset.system;render()}));
 }
 
@@ -245,7 +280,9 @@ function renderBuilder(m){
 }
 
 function render(){
-  let page=location.hash.slice(1)||'home';
+  const raw=location.hash.slice(1)||'home';
+  const jump=['about','start','changelog'].includes(raw)?raw:'';
+  let page=jump?'home':raw;
   if(!routes.some(r=>r[0]===page))page='home';
   $('#nav').innerHTML=routes.map(([r,n])=>`<a href="#${r}" class="${page===r?'active':''}" ${page===r?'aria-current="page"':''}>${n}</a>`).join('')+'<a href="academy/index.html">Academy / University ↗</a><a href="runtime.html">Runtime / Providers ↗</a><a href="guide.html">Operator guide / All systems ↗</a>';
   const m=$('#main');
@@ -263,10 +300,11 @@ function render(){
   if(page==='holodeck'){const scenes=[['The Observatory','An empty observatory overlooks an invented star system. A console displays a message from an unknown sender.',['Inspect the message','Look through the telescope']],['The Message','The message contains coordinates to a fictional moon and asks for a volunteer expedition.',['Record coordinates','Return to the observatory']],['The Telescope','A pale moon crosses the lens. Its surface is marked by a geometric beacon.',['Record beacon','Return to the observatory']],['Checkpoint','The scene is paused. The operator retains control of every next choice.',['Return to the observatory']]];let s=scenes[scene];m.innerHTML=heading('HOLODECK / Fiction','The Observatory','A small authored, non-combat simulation. No autonomous character or AI generation.')+`<div class="scene"><h2>${s[0]}</h2><p>${s[1]}</p><div class="row">${s[2].map((x,i)=>`<button data-choice="${i}">${x}</button>`).join('')}</div></div><p class="muted">Scene choice is temporary. Save an explicit event in Genesis for durable continuity.</p>`;m.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{let i=Number(b.dataset.choice);scene=scene===0?i+1:scene===3?0:i===0?3:0;render()})}
   if(page==='pocket'){m.innerHTML=heading('POCKET / Mobile','Operator pocket','A compact dashboard for mobile use. This is a responsive web view, not a native mobile app.')+`<div class="grid">${card('Records',`<div class="stat">${p.notes.length}</div><a href="#codex">Open CODEX</a>`)}${card('Timelines',`<div class="stat">${p.branches.length}</div><a href="#genesis">Open YGGDRASIL</a>`)}${card('Workflows',`<div class="stat">${p.workflows.length}</div><a href="#studio">Open Studio</a>`)}</div>`+card('Portable snapshot','<button id="pocketexport">Export workspace</button>');on('pocketexport',exportProject)}
   if(page==='protocol'){m.innerHTML=heading('LOKI Protocol / Draft','Portable context','A versioned JSON data contract for interchange. No network protocol, automatic memory sync or cross-provider guarantee.')+card('Current project',`<p>Schema: ${esc(p.schema)} · records, edges, workflows, branches, runs and modules.</p><button id="protocolcheck">Validate</button> <button id="protocolexport">Export project</button><pre id="protocolout">${esc(JSON.stringify({schema:p.schema,collections:['notes','links','workflows','branches','runs','modules']},null,2))}</pre>`);on('protocolcheck',()=>out('protocolout',L.validate(p).join('\n')||'PASS: local structural checks'));on('protocolexport',exportProject)}
+  if(jump)document.getElementById(jump)?.scrollIntoView({block:'start'});
 }
 function exportProject(){let errors=L.validate(p);if(errors.length)throw Error(errors.join('; '));download('LOKI_workspace.json',JSON.stringify(p,null,2))}
 on('export',exportProject);
-window.addEventListener('hashchange',()=>{render();$('#main').focus()});
+window.addEventListener('hashchange',()=>{render();if(!['about','start','changelog'].includes(location.hash.slice(1)))$('#main').focus()});
 render();
 
 const mobileMenu=document.getElementById('menu-toggle');if(mobileMenu){const nav=document.getElementById('nav');const closeMenu=()=>{nav.classList.remove('mobile-open');mobileMenu.setAttribute('aria-expanded','false')};mobileMenu.addEventListener('click',()=>{const expanded=nav.classList.toggle('mobile-open');mobileMenu.setAttribute('aria-expanded',String(expanded))});nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});window.addEventListener('hashchange',closeMenu);}
