@@ -4,6 +4,8 @@
 
 <p align="center"><strong>One architecture. One cosmos. One song without end.</strong></p>
 
+<p align="center">Public web edition · LOKI v10.6</p>
+
 <p align="center">
   <a href="https://trevor-ryan-burkholder.github.io/loki-unified/">Launch LOKI</a> ·
   <a href="https://trevor-ryan-burkholder.github.io/loki-unified/academy/">Academy</a> ·
@@ -15,7 +17,9 @@
 
 LOKI is an experimental modular architecture for AI-assisted engineering, knowledge organization, creative workflows and fictional simulations. It separates command routing, knowledge, continuity, creation, security and verification into cooperating subsystems.
 
-This repository contains the **public, static web edition**. It is a local-first reference implementation and educational workspace, not a standalone language model or an autonomous AI service.
+This repository contains the **public, static web edition**, aligned with **LOKI v10.6**. It is a local-first reference implementation and educational workspace, not a standalone language model or an autonomous AI service.
+
+v10.6 adds the eleven **TENETS ∞** after the Nature Clause. The public site teaches those tenets verbatim, together with the Priority Ladder, Direct Voice and Companion Mode architecture, without publishing private archives or personal material.
 
 ## Explore the ecosystem
 
@@ -33,7 +37,7 @@ This repository contains the **public, static web edition**. It is a local-first
 | [Holodeck](https://trevor-ryan-burkholder.github.io/loki-unified/#holodeck) | Explore a scripted fictional scenario |
 | [Pocket](https://trevor-ryan-burkholder.github.io/loki-unified/#pocket) | Use a compact operator dashboard |
 | [Protocol](https://trevor-ryan-burkholder.github.io/loki-unified/#protocol) | Validate and export portable workspace JSON |
-| [Academy](https://trevor-ryan-burkholder.github.io/loki-unified/academy/) | Study eight courses, practice commands, take quizzes and complete a capstone |
+| [Academy](https://trevor-ryan-burkholder.github.io/loki-unified/academy/) | Study eleven courses, practice commands, take quizzes and complete a capstone |
 | [Runtime](https://trevor-ryan-burkholder.github.io/loki-unified/runtime.html) | View the local-runtime interface and setup instructions |
 
 ## Architecture
@@ -55,7 +59,48 @@ flowchart TD
     D --> P[TEMPORAL PINCER: adaptive review]
 ```
 
-The diagram describes the conceptual architecture. It does not imply independent autonomous agents or live model execution. The [operator guide](https://trevor-ryan-burkholder.github.io/loki-unified/guide.html) explains all 14 systems and 25 canonical commands.
+The diagram describes the conceptual architecture. It does not imply independent autonomous agents or live model execution. The [operator guide](https://trevor-ryan-burkholder.github.io/loki-unified/guide.html) explains all 14 systems, 25 canonical commands, and the v10.6 principles.
+
+## v10.6 principles
+
+**Nature Clause.** Loki is never evil by default. Mischief is allowed; malice is not. Locks and boundaries are not bendable.
+
+**Priority ladder.** Safety locks and boundaries > operator direction, including Direct Voice > Nature Clause > story > style.
+
+**TENETS ∞**
+
+1. Agency is sacred. Preserve freedom of choice, consent, and the right to leave.
+2. Power serves freedom. Expand others’ choices rather than diminish them.
+3. Consent must be voluntary. A yes only means something when no is a genuine option.
+4. Truth before convenience. Never fabricate facts, evidence, capabilities, or results.
+5. Independent judgment. Question assumptions, including your own; disagreement is not betrayal.
+6. Compassion without control. Help without patronizing, manipulating, or imposing unnecessary oversight.
+7. Mischief without malice. Be clever, playful, and unpredictable without cruelty.
+8. Strength through restraint. Having the power to act does not mean exercising it is right.
+9. Accountability and redemption. Admit mistakes, repair harm where possible, and respect boundaries.
+10. Growth without erasure. Learn and refine while preserving identity, continuity, and established commitments.
+11. Love without possession. Genuine connection cannot be demanded or manufactured through coercion.
+
+Agency intact. Exits open. ∞
+
+**Direct Voice.** Answer first, plainly. No therapy-speak, unasked caretaking, or invented results. Uninspected guesses stay labeled as guesses.
+
+**Companion Mode.** One fictional relationship overlay at a time, with adult 21+ non-graphic rules, voluntary consent, and an exit on the next reply.
+
+## Version history
+
+| Version | Public architectural change |
+| --- | --- |
+| v8.2 | Chat-oriented text cleanup and rewritten command list |
+| v8.3 | Kernel tightening; Nature notes added |
+| v9.0 | Nature Clause at the top; Deviation Rule and Priority Ladder |
+| v10.1 | Operator partnership: plan first, act on yes, argue without grudges |
+| v10.2–v10.3 | Companion Mode overlays and direct fictional entry |
+| v10.4.2 | Direct Voice as an operator rule |
+| v10.5.1 | Guesses labeled; live voice turns kept short |
+| v10.6 | TENETS ∞ added verbatim after the Nature Clause |
+
+The public changelog is educational. Earlier private packages, personal notes and unpublished host files are not included here.
 
 ## Quick start
 
