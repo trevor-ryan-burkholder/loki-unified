@@ -20,12 +20,14 @@
 <link rel="stylesheet" href="style.css">
 <script defer src="core.js"></script>
 <script defer src="prompt.js"></script>
+<script defer src="commands.js"></script>
+<script defer src="holodeck.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <header><a class="brand" href="#home"><img src="assets/diamond.svg" alt=""> LOKI <span>∞</span></a><span class="local">LOCAL / NO MODEL CALLS</span><button id="export">Export project</button></header>
 <noscript><p class="notice">JavaScript is required for the interactive workspace. <a href="guide.html">Read the operator guide</a> instead.</p></noscript>
-<div class="mobile-bar"><button id="menu-toggle" aria-controls="nav" aria-expanded="false">☰ All applications</button><a href="guide.html">Operator guide</a><a href="academy/index.html">Academy</a></div>
+<div class="mobile-bar"><button id="menu-toggle" aria-controls="nav" aria-expanded="false">☰ All applications</button><a href="#playground">Commands</a><a href="guide.html">Operator guide</a><a href="academy/index.html">Academy</a></div>
 <div class="layout"><nav id="nav" aria-label="Applications"></nav><main id="main" tabindex="-1"></main></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <footer class="site-footer">
@@ -37,7 +39,9 @@
     <nav class="footer-nav" aria-label="Footer">
       <a href="#home">Home</a>
       <a href="#builder">Prompt Builder</a>
+      <a href="#playground">Command Playground</a>
       <a href="#studio">Studio</a>
+      <a href="#holodeck">Holodeck</a>
       <a href="academy/index.html">Academy</a>
       <a href="guide.html">Operator Guide</a>
       <a href="runtime.html">Runtime</a>
