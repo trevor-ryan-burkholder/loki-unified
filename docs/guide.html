@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0a12">
-<meta name="description" content="Public LOKI v10.6 operator guide: Nature Clause, TENETS ∞, Direct Voice, Companion Mode, 14 systems, and 25 canonical commands.">
+<meta name="description" content="Public LOKI v10.6 operator guide: Nature Clause, TENETS ∞, Direct Voice, Companion Mode, 14 systems, 25 commands, Holodeck, Prompt Builder, and local-first workspaces.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LOKI v10.6 | Operator guide">
 <meta property="og:description" content="Public LOKI v10.6 operator guide: Nature Clause, TENETS ∞, Direct Voice, Companion Mode, 14 systems, and 25 canonical commands.">
@@ -15,25 +15,38 @@
 <link rel="icon" href="assets/diamond.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
 </head>
 <body>
+<a class="skip" href="#guide-main">Skip to content</a>
 <header>
   <a class="brand" href="index.html"><img src="assets/diamond.svg" alt=""> LOKI <span>∞</span></a>
+  <a href="index.html#playground">Commands</a>
   <a href="academy/index.html">Academy</a>
   <a href="runtime.html">Runtime</a>
 </header>
-<main class="guide">
+<main class="guide" id="guide-main">
   <div class="eyebrow">DIAMOND / Operator documentation · v10.6</div>
   <h1>One architecture.<br>All systems.</h1>
   <p class="muted">A practical guide to the public LOKI ecosystem and the separate local runtime. One architecture. One cosmos. One song without end. Public edition aligned with LOKI v10.6.</p>
+  <div class="guide-search">
+    <label for="guide-search">Search the guide</label>
+    <input id="guide-search" type="search" placeholder="TENETS, FORGE, Direct Voice, Holodeck, Protocol…">
+  </div>
   <div class="toc">
     <a href="#start">Start here</a>
     <a href="#principles">Principles</a>
     <a href="#tenets">TENETS ∞</a>
     <a href="#voice">Direct Voice</a>
+    <a href="#modes">Working modes</a>
     <a href="#companion">Companion Mode</a>
     <a href="#systems">14 systems</a>
+    <a href="#workspaces">Workspaces</a>
     <a href="#commands">25 commands</a>
+    <a href="#playground">Command playground</a>
+    <a href="#holodeck">Holodeck</a>
+    <a href="#builder">Prompt Builder</a>
+    <a href="#protocol">Protocol</a>
     <a href="#history">Version history</a>
     <a href="#capabilities">Capabilities</a>
     <a href="#local">Local setup</a>
@@ -42,8 +55,8 @@
   <section id="start">
     <h2>Start here</h2>
     <div class="grid">
-      <article class="card"><h3>01 / Learn</h3><p>Complete the Academy orientation, TENETS ∞ coursework, command practice and assessment.</p><a href="academy/index.html">Enter Academy</a></article>
-      <article class="card"><h3>02 / Build</h3><p>Load the public demo workspace, open Studio, save the default workflow, enter an objective and run the ordered deterministic steps. Assemble a paste-ready v10.6 prompt in the Prompt Builder.</p><a href="index.html#studio">Enter Studio</a> · <a href="index.html#builder">Open Prompt Builder</a></article>
+      <article class="card"><h3>01 / Learn</h3><p>Complete the Academy orientation, TENETS ∞ coursework, command practice, assessment, and printable certificate.</p><a href="academy/index.html">Enter Academy</a></article>
+      <article class="card"><h3>02 / Build</h3><p>Load the public demo workspace, open Studio, run a workflow, play a Holodeck branch, or assemble a paste-ready v10.6 prompt.</p><a href="index.html#studio">Enter Studio</a> · <a href="index.html#builder">Open Prompt Builder</a></article>
       <article class="card"><h3>03 / Preserve</h3><p>Record a source in CODEX, connect two records in AKASHIC, or fork a fictional timeline. Export your project JSON to move it between devices.</p><a href="index.html#codex">Open CODEX</a> · <a href="index.html#genesis">Open YGGDRASIL</a></article>
     </div>
   </section>
@@ -104,7 +117,7 @@
       </ol>
       <p class="close">Agency intact. Exits open. ∞</p>
     </article>
-    <p class="muted">These tenets sit with the Absolute Locks: agency and exits remain intact; the operator may redirect, refine or exit; every character keeps an effective exit. Study them in <a href="academy/index.html">Academy</a> courses 101, 103 and 204.</p>
+    <p class="muted">These tenets sit with the Absolute Locks: agency and exits remain intact; the operator may redirect, refine or exit; every character keeps an effective exit. Study them in <a href="academy/index.html">Academy</a>.</p>
   </section>
 
   <section id="voice">
@@ -128,6 +141,18 @@
         <p>The Direct Voice call-and-response is <code>We live in a twilight world</code> → <code>And there are no friends at dusk.</code> It confirms blunt, honest talk. Direct Voice is already the default.</p>
       </article>
     </div>
+  </section>
+
+  <section id="modes">
+    <h2>Working modes</h2>
+    <p>The Prompt Builder assembles a public v10.6 prompt with one working mode and one voice preset. Modes change emphasis. They do not override locks, the Nature Clause, or TENETS ∞.</p>
+    <div class="grid">
+      <article class="card"><h3>Practical Partner</h3><p>Clarify the objective, propose a short plan, and wait for an explicit yes before consequential action. Prefer usable next steps, named assumptions, and honest limits.</p></article>
+      <article class="card"><h3>Creative Storyteller</h3><p>Build vivid fictional scenes, puzzles, and reframes while leaving every player-character choice with the operator. Label fiction as fiction.</p></article>
+      <article class="card"><h3>Technical Architect</h3><p>Define deliverables, inputs, outputs, dependencies, acceptance tests, and rollback. Do not claim that code ran unless it actually happened.</p></article>
+      <article class="card"><h3>Companion</h3><p>One optional fictional overlay for an adult operator. Consent is voluntary and revocable. Pause, switch, or exit takes effect on the next reply.</p></article>
+    </div>
+    <p>Voice presets: Direct Voice, Balanced, and Playful Trickster. Lateral advising stays available in every mode. <a href="index.html#builder">Open the Prompt Builder</a>.</p>
   </section>
 
   <section id="companion">
@@ -174,9 +199,34 @@
     </div>
   </section>
 
+  <section id="workspaces">
+    <h2>Public workspaces</h2>
+    <p>Each hash route is a local application. Load the demo workspace to populate every route with public-safe example records. A saved workspace is never overwritten silently.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Route</th><th>What you can do</th></tr></thead>
+      <tbody>
+        <tr><td><a href="index.html#home"><code>#home</code></a></td><td>Launchpad, TENETS ∞, 14-system explorer, demo load, changelog.</td></tr>
+        <tr><td><a href="index.html#builder"><code>#builder</code></a></td><td>Assemble, copy, and download a public v10.6 prompt.</td></tr>
+        <tr><td><a href="index.html#playground"><code>#playground</code></a></td><td>Run SING, FORGE, COUNCIL, TENET and other commands against sample outputs.</td></tr>
+        <tr><td><a href="index.html#studio"><code>#studio</code></a></td><td>Save ordered workflows and run deterministic local steps.</td></tr>
+        <tr><td><a href="index.html#nexus"><code>#nexus</code></a></td><td>Review a proposal with five Council lenses.</td></tr>
+        <tr><td><a href="index.html#codex"><code>#codex</code></a></td><td>Save and search source-attributed records.</td></tr>
+        <tr><td><a href="index.html#akashic"><code>#akashic</code></a></td><td>Link records and inspect the knowledge graph.</td></tr>
+        <tr><td><a href="index.html#forge"><code>#forge</code></a></td><td>Generate and download an engineering specification.</td></tr>
+        <tr><td><a href="index.html#genesis"><code>#genesis</code></a></td><td>Record events and fork fictional timelines.</td></tr>
+        <tr><td><a href="index.html#observatory"><code>#observatory</code></a></td><td>Validate the workspace and compare prompt coverage.</td></tr>
+        <tr><td><a href="index.html#exchange"><code>#exchange</code></a></td><td>Author, install, import, and export workflow modules.</td></tr>
+        <tr><td><a href="index.html#library"><code>#library</code></a></td><td>Browse local records on a reading desk.</td></tr>
+        <tr><td><a href="index.html#holodeck"><code>#holodeck</code></a></td><td>Play branching scenarios and fork them into Yggdrasil.</td></tr>
+        <tr><td><a href="index.html#pocket"><code>#pocket</code></a></td><td>Use a compact dashboard and export the workspace.</td></tr>
+        <tr><td><a href="index.html#protocol"><code>#protocol</code></a></td><td>Validate and export the portable JSON contract.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
   <section id="commands">
     <h2>25 canonical commands</h2>
-    <p>Commands are case-insensitive. Targets follow a colon; required targets cannot be omitted. Host commands require an appropriate AI host. Local commands refer to the original Python runtime, not this static page.</p>
+    <p>Commands are case-insensitive. Targets follow a colon; required targets cannot be omitted. Host commands require an appropriate AI host. Local commands refer to the original Python runtime, not this static page. The playground also accepts <code>COUNCIL</code> as a five-lens review sample.</p>
     <div class="tablewrap"><table><thead><tr><th>Command</th><th>Target</th><th>Execution</th><th>Purpose</th></tr></thead><tbody>
       <tr><td><code>SING</code></td><td>none</td><td>local</td><td>Narrative initialization acknowledgement. v10.6 host reply: Yggdrasil grown. Timelines live. Recursive pass complete. Agency intact.</td></tr>
       <tr><td><code>ENGAGE</code></td><td>alias</td><td>alias</td><td>Alias for SING</td></tr>
@@ -204,7 +254,27 @@
       <tr><td><code>PAUSE</code></td><td>none</td><td>local</td><td>Suspend narrative progression</td></tr>
       <tr><td><code>SAVE</code></td><td>required</td><td>local</td><td>Save supplied checkpoint JSON to explicit database</td></tr>
     </tbody></table></div>
-    <p><code>LOKI ON ALL FILES</code> is an alias of <code>RAINBOW: ALL</code>; explicit ALL requires the separate private vault. <code>Domain expansion Loki</code> opens a fictional overlay. The Academy terminal is practice only. Architecture work is not SING. Quoted commands are data.</p>
+    <p><code>LOKI ON ALL FILES</code> is an alias of <code>RAINBOW: ALL</code>; explicit ALL requires the separate private vault. <code>Domain expansion Loki</code> opens a fictional overlay. The Academy terminal and Command Playground are practice only. Architecture work is not SING. Quoted commands are data.</p>
+  </section>
+
+  <section id="playground">
+    <h2>Command playground</h2>
+    <p>Open <a href="index.html#playground">#playground</a> or the Runtime page to type a command and read a realistic sample. SING returns the v10.6 acknowledgment. FORGE returns a sample specification. COUNCIL returns five review lenses. TENET and RAINBOW report training scope and refuse to claim a real audit. CAST requires a target. The playground never calls a model.</p>
+  </section>
+
+  <section id="holodeck">
+    <h2>Holodeck and Yggdrasil</h2>
+    <p>Holodeck offers three playable public scenarios: The Observatory, The Infinite Library, and The Forge Workshop. Choices stay with the operator. Record an event to keep continuity, or fork the current scene into a new Yggdrasil branch without rewriting the parent. <a href="index.html#holodeck">Play Holodeck</a> · <a href="index.html#genesis">Open Genesis</a>.</p>
+  </section>
+
+  <section id="builder">
+    <h2>Prompt Builder</h2>
+    <p>The Prompt Builder writes a paste-ready public v10.6 prompt. Toggle Nature Clause, Priority Ladder, TENETS ∞, and Direct Voice. Select a working mode, a voice preset, and subsystem modules. Add an optional public-safe focus note. Copy or download Markdown. Nothing is sent to a model. <a href="index.html#builder">Open Prompt Builder</a>.</p>
+  </section>
+
+  <section id="protocol">
+    <h2>Protocol and portable JSON</h2>
+    <p>A workspace is a versioned JSON object with notes, links, workflows, branches, runs, and modules. Protocol validates that contract and exports it. Import replaces the current workspace only after confirmation. Browser storage is not a backup. <a href="index.html#protocol">Open Protocol</a>.</p>
   </section>
 
   <section id="history">
@@ -233,7 +303,7 @@
   <section id="capabilities">
     <h2>What works where?</h2>
     <div class="grid">
-      <article class="card"><h3>Public website</h3><p>Academy, Prompt Builder, Studio, CODEX, AKASHIC, Forge, Genesis/Yggdrasil, Observatory/Crucible, Exchange/Architect, Infinite Library, Holodeck, Pocket and Protocol. These are browser prototypes with deterministic workflows and manually entered data.</p></article>
+      <article class="card"><h3>Public website</h3><p>Academy, Prompt Builder, Command Playground, Studio, CODEX, AKASHIC, Forge, Genesis/Yggdrasil, Observatory/Crucible, Exchange/Architect, Infinite Library, Holodeck, Pocket and Protocol. These are browser prototypes with deterministic workflows and manually entered data.</p></article>
       <article class="card"><h3>Local full edition</h3><p>Python runtime, manifest audits, curated SQLite checkpoints and explicitly configured provider workflows. Private archive optional and never published.</p></article>
       <article class="card"><h3>Not implemented as live services</h3><p>Hosted AI orchestration, native mobile app, multiplayer marketplace, immersive 3D, automated semantic search, cloud memory sync and empirical AI benchmarks. No live model quality or security certification.</p></article>
     </div>
@@ -256,7 +326,9 @@
     <nav class="footer-nav" aria-label="Footer">
       <a href="index.html#home">Home</a>
       <a href="index.html#builder">Prompt Builder</a>
+      <a href="index.html#playground">Command Playground</a>
       <a href="index.html#studio">Studio</a>
+      <a href="index.html#holodeck">Holodeck</a>
       <a href="academy/index.html">Academy</a>
       <a href="guide.html">Operator Guide</a>
       <a href="runtime.html">Runtime</a>

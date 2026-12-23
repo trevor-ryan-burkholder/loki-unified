@@ -35,11 +35,12 @@ v10.6 adds the eleven **TENETS ∞** after the Nature Clause. The public site te
 | [Observatory / Crucible](https://trevor-ryan-burkholder.github.io/loki-unified/#observatory) | Inspect local workspace integrity and compare prompt structure |
 | [Exchange / Architect](https://trevor-ryan-burkholder.github.io/loki-unified/#exchange) | Create and exchange portable workflow modules |
 | [Infinite Library](https://trevor-ryan-burkholder.github.io/loki-unified/#library) | Browse local knowledge records |
-| [Holodeck](https://trevor-ryan-burkholder.github.io/loki-unified/#holodeck) | Explore a scripted fictional scenario |
+| [Command Playground](https://trevor-ryan-burkholder.github.io/loki-unified/#playground) | Run SING, FORGE, COUNCIL, TENET and other commands against sample outputs |
+| [Holodeck](https://trevor-ryan-burkholder.github.io/loki-unified/#holodeck) | Play branching fictional scenarios and fork them into Yggdrasil |
 | [Pocket](https://trevor-ryan-burkholder.github.io/loki-unified/#pocket) | Use a compact operator dashboard |
 | [Protocol](https://trevor-ryan-burkholder.github.io/loki-unified/#protocol) | Validate and export portable workspace JSON |
-| [Academy](https://trevor-ryan-burkholder.github.io/loki-unified/academy/) | Study eleven courses, practice commands, take quizzes and complete a capstone |
-| [Runtime](https://trevor-ryan-burkholder.github.io/loki-unified/runtime.html) | View the local-runtime interface and setup instructions |
+| [Academy](https://trevor-ryan-burkholder.github.io/loki-unified/academy/) | Study the full Loki University curriculum, take the assessment, and print a certificate |
+| [Runtime](https://trevor-ryan-burkholder.github.io/loki-unified/runtime.html) | Use the command playground and read local-runtime setup instructions |
 
 ## Architecture
 
@@ -108,7 +109,7 @@ The public changelog is educational. Earlier private packages, personal notes an
 No account, API key or installation is required to use the public website.
 
 1. Open [LOKI](https://trevor-ryan-burkholder.github.io/loki-unified/).
-2. Load the public demo workspace, start the Academy, or enter Studio.
+2. Load the public demo workspace, start the Academy, open the Command Playground, or enter Studio.
 3. Save a workflow with ordered subsystem names, such as DIAMOND, FORGE, RAINBOW, TENET.
 4. Enter an objective and run the local workflow.
 5. Optionally assemble a public v10.6 prompt in the [Prompt Builder](https://trevor-ryan-burkholder.github.io/loki-unified/#builder).
@@ -134,11 +135,16 @@ docs/
   app.js              Application routes and interactions
   core.js             Deterministic workspace engine
   prompt.js           Public v10.6 prompt assembler
+  commands.js         Public command registry and playground simulator
+  holodeck.js         Playable Holodeck / Yggdrasil scenarios
   style.css           Shared visual system
   guide.html          Operator guide
-  academy/index.html  Standalone learning portal
-  runtime.html        Local runtime interface
-  runtime.js          Local API client
+  guide.js            Operator guide search
+  academy/index.html  Loki University / Academy portal
+  academy/academy.js  Curriculum, progress, assessment, certificate
+  academy/curriculum.js  Course, exam, and command data
+  runtime.html        Local runtime interface and command playground
+  runtime.js          Playground plus local API client
   assets/diamond.svg  Public brand asset
   .nojekyll           Static Pages configuration
 ```
@@ -182,7 +188,7 @@ A successful deployment confirms publication by GitHub, not full functional corr
 - Secure hosted provider orchestration and genuine multi-model deliberation
 - Searchable persistent knowledge and semantic retrieval
 - Reproducible AI evaluation
-- Expanded Academy curriculum and practical labs
+- Additional Academy labs beyond the public v10.6 curriculum
 - Portable module ecosystem and richer fictional simulation
 
 These are development objectives, not existing production services.
